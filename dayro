@@ -1,0 +1,61 @@
+index.html<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Quieres pasar más meses conmigo? ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="moon"></div>
+
+<div class="container">
+
+    <div class="heart">❤️</div>
+
+    <h1>Ya llevamos dos meses escribiendo nuestra historia...</h1>
+
+    <p>
+        Y sinceramente, no quiero que esto se quede aquí.<br>
+        Me encanta cada momento contigo y quiero seguir creando recuerdos.
+    </p>
+
+    <h2>
+        ¿Quieres pasar muchos meses más conmigo? 🌙
+    </h2>
+
+    <div class="buttons">
+        <button id="yes">Sí ❤️</button>
+        <button id="no">No 🙈</button>
+    </div>
+
+</div>
+
+
+<div id="final" class="hidden">
+
+    <h1>💖 Sabía que dirías que sí.</h1>
+
+    <p>
+        Gracias por estos dos meses tan increíbles.<br><br>
+
+        Ojalá este sea solo el principio de todos los que nos quedan por vivir juntos.
+        <br><br>
+
+        <b>Porque contigo, dos meses saben a muy poco. 🤍</b>
+        <br><br>
+
+        ✨ Ahora... vamos a por el tercero. 🌙
+    </p>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
